@@ -43,7 +43,8 @@ python -m http.server 8000
 ```
 เปิด http://localhost:8000/cars.html
 
-**ผลลัพธ์:** ![Ex1](<img width="1919" height="1079" alt="Screenshot 2026-12-18 123954" src="https://github.com/user-attachments/assets/141681a3-015b-4485-b45e-81eff9b53638" />)
+**ผลลัพธ์:** ![Ex1]
+(<img width="1919" height="1079" alt="Screenshot 2026-12-18 123954" src="https://github.com/user-attachments/assets/141681a3-015b-4485-b45e-81eff9b53638" />)
 
 ---
 
@@ -62,7 +63,8 @@ python -m http.server 8000
 ```
 เปิด http://localhost:8000/mobilenet.html แล้วอัปโหลดภาพ
 
-**ผลลัพธ์:** ![Ex2](<img width="1919" height="1079" alt="Screenshot 2026-12-18 124246" src="https://github.com/user-attachments/assets/6ea4a34b-1e5e-4a64-a2c1-b67ecad2674f" />)
+**ผลลัพธ์:** ![Ex2]
+(<img width="1919" height="1079" alt="Screenshot 2026-12-18 124246" src="https://github.com/user-attachments/assets/6ea4a34b-1e5e-4a64-a2c1-b67ecad2674f" />)
 
 ---
 
@@ -81,7 +83,8 @@ pip install -r requirements.txt
 python fashion.py
 ```
 
-**ผลลัพธ์:** ![Ex3](<img width="1919" height="1079" alt="Screenshot 2026-12-18 121908" src="https://github.com/user-attachments/assets/9a29b463-015d-497b-ba62-f0d510640bf3" />)
+**ผลลัพธ์:** ![Ex3]
+(<img width="1919" height="1079" alt="Screenshot 2026-12-18 121908" src="https://github.com/user-attachments/assets/9a29b463-015d-497b-ba62-f0d510640bf3" />)
 
 ---
 
@@ -108,4 +111,5 @@ python app.py --image photo.jpg --queries "a cat,a sofa"
 ```
 ครั้งแรกต้องมีอินเทอร์เน็ตเพื่อดาวน์โหลดโมเดล หากไม่มี GPU จะรันบน CPU (ราว 1-2 FPS)
 
-**ผลลัพธ์:** ![homework](<img width="1919" height="1079" alt="Screenshot 2026-12-18 123813" src="https://github.com/user-attachments/assets/faab2b6a-d818-4523-8e92-7b2fd94ac3ff" />)
+**ผลลัพธ์:** ![homework]
+(<img width="1919" height="1079" alt="Screenshot 2026-12-18 123813" src="https://github.com/user-attachments/assets/faab2b6a-d818-4523-8e92-7b2fd94ac3ff" />)
